@@ -1,0 +1,6 @@
+{
+  "name": "SAN’S DENTAL",
+  "description": "Cabinet dentaire à Ngaoundéré spécialisé en soins dentaires, prothèses, chirurgie dentaire et implants.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
